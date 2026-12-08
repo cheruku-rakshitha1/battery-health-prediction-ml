@@ -1,4 +1,3 @@
-# battery-health-prediction-ml
 # Battery Health Prediction Using Machine Learning
 
 ## Project Overview
